@@ -44,15 +44,17 @@ room for 200.
    - Linux: `~/.config/metro-maker4/mods/`
 3. Restart Subway Builder and enable **Allen Bus** in Settings > Mods.
 
-Don't run it alongside Mode Manager or Dan Trains Abridged: they also register a
-train type with the id `brt`, and whichever loads last wins.
+In game the buses are called **Local Bus** and **BRT**. Their internal ids are
+`allen-local-bus` and `allen-brt`, so Allen Bus can run alongside Mode Manager or
+Dan Trains Abridged without replacing their buses.
 
 ## Known limitations
 
 - Elevation cost multipliers (tunnels, viaducts) may only affect build cost on
   1.8; on 1.7.2 the game appears to use its global multipliers instead.
-- Train type ids (`local-bus`, `brt`) are saved in your games. Changing them
-  later would break saves that use them.
+- Train type ids (`allen-local-bus`, `allen-brt`) are saved in your games and
+  will not change, so saves keep working across updates. If the mod is disabled,
+  tracks built with it show the raw id instead of the bus name.
 
 ## Credits
 
@@ -69,8 +71,9 @@ This is an unofficial fan mod and isn't affiliated with Subway Builder's develop
 
 Modified by Allen in 2026:
 
-- Kept only Local Bus and BRT; removed every other train type and all edits to
-  the game's built-in types and global constants.
+- Kept only Local Bus and BRT (internal ids `allen-local-bus` and `allen-brt`);
+  removed every other train type and all edits to the game's built-in types and
+  global constants.
 - Buses are 2–3 sections of 9.15 m (60 ft or 90 ft) at 100 riders per section.
 - Top speed 65 mph (California freeway limit for a bus that isn't towing).
 - Turned road snapping (street running) back on; added light-rail-style crossing

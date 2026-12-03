@@ -58,7 +58,7 @@
 
 	api.hooks.onMapReady(() => {
 		api.trains.registerTrainType({
-			id: "local-bus",
+			id: "allen-local-bus", // internal id only; players see the name below
 			name: "Local Bus",
 			description: "Standard city bus for frequent neighborhood service",
 			stats: {
@@ -105,7 +105,7 @@
 				TRENCHED: 2.5, // 1.8+: same as BRT ($2.5k/m)
 				RAMP: 2.5 // 1.8+: same as BRT ($2.5k/m)
 			},
-			compatibleTrackTypes: ["local-bus", "brt"],
+			compatibleTrackTypes: ["allen-local-bus", "allen-brt"],
 			appearance: { color: "#6b7280" },
 			portalCost: 10000000, // surcharge per at-grade ↔ cut-and-cover portal
 			rampCost: 5000000,    // surcharge per at-grade ↔ elevated ramp
@@ -126,7 +126,7 @@
 		})
 
 		api.trains.registerTrainType({
-			id: "brt",
+			id: "allen-brt", // internal id only; players see the name below
 			name: "BRT",
 			description: "High-capacity bus for dedicated rapid transit corridors",
 			stats: {
@@ -173,7 +173,7 @@
 				TRENCHED: 0.5,
 				RAMP: 0.5
 			},
-			compatibleTrackTypes: ["brt", "local-bus"],
+			compatibleTrackTypes: ["allen-brt", "allen-local-bus"],
 			appearance: { color: "#ef4444" },
 			portalCost: 10000000, // surcharge per at-grade ↔ cut-and-cover portal
 			rampCost: 5000000,    // surcharge per at-grade ↔ elevated ramp
