@@ -1,0 +1,19 @@
+{
+    "id": "allenbus",
+    "name": "Allen Bus",
+    "description": "Two bus modes for Subway Builder: Local Bus and BRT. Adapted from Mode Manager (Matt Lydon) via Dan Trains Abridged (DanielD1909). Targets 1.7.2 and is written to behave the same on 1.8.",
+    "version": "0.2.0",
+    "author": {
+        "name": "Allen"
+    },
+    "main": "index.js",
+    "license": "GPL-3.0-or-later",
+    "keywords": [
+        "subway-builder",
+        "mod",
+        "bus"
+    ],
+    "dependencies": {
+        "subway-builder": ">=1.7.2"
+    }
+}
