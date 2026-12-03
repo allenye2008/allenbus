@@ -3,7 +3,10 @@
 Two bus modes for [Subway Builder](https://www.subwaybuilder.com): **Local Bus** and **BRT**.
 Built for Subway Builder 1.7.2 and written to behave the same on the 1.8 beta.
 
-> Early version (0.2.0). Numbers may still change.
+> **Status: 0.2.0, built for Subway Builder 1.7.2, not yet tested in game.**
+> It has only been checked offline against the game's modding code; nobody has
+> played with it yet. Numbers may still change. Compatibility with 1.8.x is
+> being checked.
 
 ## The buses
 
